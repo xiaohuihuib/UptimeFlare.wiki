@@ -58,5 +58,7 @@ It will expose a HTTP service on port 3000. Assuming the domain vps.example.com 
 If you don't want to use a server, you can also deploy the check proxy using other third-party platforms that support Node.js. Vercel (free plan) is used as a simple example below, but you can deploy it using any platform you trust (e.g. Amazon Lambda, GCP Cloud Run, Aliyun FC, Netlify, Fly.io, etc.). Different platforms may have different configurations, please refer to the documentation of the platform you are using.
 
 1.Create [new project](https://vercel.com/new) and import the UptimeFlare project under YOUR account. Choose proxy folder as root folder. 
+![alt](https://private-user-images.githubusercontent.com/36782264/433060011-50bc6c3b-e7fd-4a43-a922-5a9c4af1f700.png)
 
 2.Use the publicly accessible URL as checkProxy config, e.g. https://your-custom-name.vercel.app/ on Vercel. For the Vercel platform, you can implement geo specific monitoring by selecting the region where your proxy runs in the project settings. Most platforms should have a similar configuration.
+![alt](https://private-user-images.githubusercontent.com/36782264/433060215-f28bbf02-b9b5-4374-9b56-d1c725d0df97.png)
