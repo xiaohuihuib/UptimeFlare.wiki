@@ -106,21 +106,3 @@ const maintenances: MaintenanceConfig[] = [
     color: 'blue',
   },
 }
-Pages 12
-Find a page or section…
-[Home](https://github.com/lyc8503/UptimeFlare/wiki)
-[Check proxy setup](https://github.com/lyc8503/UptimeFlare/wiki/Check-proxy-setup)
-[Configuration](https://github.com/lyc8503/UptimeFlare/wiki/Configuration)
-[PageConfig](https://github.com/lyc8503/UptimeFlare/wiki/Configuration#pageconfig)
-[WorkerConfig](https://github.com/lyc8503/UptimeFlare/wiki/Configuration#workerconfig)
-[MaintenanceConfig](https://github.com/lyc8503/UptimeFlare/wiki/Configuration#maintenanceconfig)
-[Embed as an iframe](https://github.com/lyc8503/UptimeFlare/wiki/Embed-as-an-iframe)
-[Fetch data in JSON format](https://github.com/lyc8503/UptimeFlare/wiki/Fetch-data-in-JSON-format)
-[Geo specific checks setup](https://github.com/lyc8503/UptimeFlare/wiki/Geo-specific-checks-setup)
-[How to develop](https://github.com/lyc8503/UptimeFlare/wiki/How-to-develop)
-[Quickstart](https://github.com/lyc8503/UptimeFlare/wiki/Quickstart)
-[Scheduled Maintenance](https://github.com/lyc8503/UptimeFlare/wiki/Scheduled-Maintenance)
-[Setup notification](https://github.com/lyc8503/UptimeFlare/wiki/Setup-notification)
-[Synchronize updates from upstream](https://github.com/lyc8503/UptimeFlare/wiki/Synchronize-updates-from-upstream)
-[Use your own domain for status page with CNAME](https://github.com/lyc8503/UptimeFlare/wiki/Use-your-own-domain-for-status-page-with-CNAME)
-Clone this wiki locally
