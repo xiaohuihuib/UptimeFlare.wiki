@@ -57,25 +57,6 @@ It will expose a HTTP service on port 3000. Assuming the domain vps.example.com 
 
 If you don't want to use a server, you can also deploy the check proxy using other third-party platforms that support Node.js. Vercel (free plan) is used as a simple example below, but you can deploy it using any platform you trust (e.g. Amazon Lambda, GCP Cloud Run, Aliyun FC, Netlify, Fly.io, etc.). Different platforms may have different configurations, please refer to the documentation of the platform you are using.
 
-Create [new project](https://vercel.com/new) and import the UptimeFlare project under YOUR account. Choose proxy folder as root folder. 
+1.Create [new project](https://vercel.com/new) and import the UptimeFlare project under YOUR account. Choose proxy folder as root folder. 
 
-Use the publicly accessible URL as checkProxy config, e.g. https://your-custom-name.vercel.app/ on Vercel. For the Vercel platform, you can implement geo specific monitoring by selecting the region where your proxy runs in the project settings. Most platforms should have a similar configuration. 
-
-Pages 12
-Find a page or section…
-[Home](https://github.com/lyc8503/UptimeFlare/wiki)
-[Check proxy setup](https://github.com/lyc8503/UptimeFlare/wiki/Check-proxy-setup)
-[Option 1 - Cloudflare (self-contained)](https://github.com/lyc8503/UptimeFlare/wiki/Check-proxy-setup#option-1---cloudflare-self-contained)
-[Option 2 - [Experimental] Global ping](https://github.com/lyc8503/UptimeFlare/wiki/Check-proxy-setup#option-2---experimental-global-ping)
-[Option 3 - Third-party serverless platforms / VPS](https://github.com/lyc8503/UptimeFlare/wiki/Check-proxy-setup#option-3---third-party-serverless-platforms--vps)
-[Configuration](https://github.com/lyc8503/UptimeFlare/wiki/Configuration)
-[Embed as an iframe](https://github.com/lyc8503/UptimeFlare/wiki/Embed-as-an-iframe)
-[Fetch data in JSON format](https://github.com/lyc8503/UptimeFlare/wiki/Fetch-data-in-JSON-format)
-[Geo specific checks setup](https://github.com/lyc8503/UptimeFlare/wiki/Geo-specific-checks-setup)
-[How to develop](https://github.com/lyc8503/UptimeFlare/wiki/How-to-develop)
-[Quickstart](https://github.com/lyc8503/UptimeFlare/wiki/Quickstart)
-[Scheduled Maintenance](https://github.com/lyc8503/UptimeFlare/wiki/Scheduled-Maintenance)
-[Setup notification](https://github.com/lyc8503/UptimeFlare/wiki/Setup-notification)
-[Synchronize updates from upstream](https://github.com/lyc8503/UptimeFlare/wiki/Synchronize-updates-from-upstream)
-[Use your own domain for status page with CNAME](https://github.com/lyc8503/UptimeFlare/wiki/Use-your-own-domain-for-status-page-with-CNAME)
-Clone this wiki locally
+2.Use the publicly accessible URL as checkProxy config, e.g. https://your-custom-name.vercel.app/ on Vercel. For the Vercel platform, you can implement geo specific monitoring by selecting the region where your proxy runs in the project settings. Most platforms should have a similar configuration.
